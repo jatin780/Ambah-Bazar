@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jatin Sharma | Full Stack Web &amp; App Developer — Personal Portfolio</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Jatin Sharma, a 3rd-year Engineering student at LPU specializing in Full Stack Development, building modern websites and apps. Hire me for your next project."
+  />
+  <meta
+    name="keywords"
+    content="Jatin Sharma, LPU, Full Stack Developer, website developer, app developer, freelance web developer, portfolio, hire web developer, custom websites, mobile apps"
+  />
+  <meta name="author" content="Jatin Sharma" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Jatin Sharma | Website &amp; App Developer" />
+  <meta
+    property="og:description"
+    content="Looking to build a website or app? Explore my portfolio and let's work together."
+  />
+  <meta property="og:url" content="https://yourdomain.com/" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jatin Sharma | Website &amp; App Developer" />
+  <meta
+    name="twitter:description"
+    content="Freelance Website & App Developer available for new projects."
+  />
+
+  <link rel="canonical" href="https://yourdomain.com/" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%233b82f6'/%3E%3Cstop offset='100%25' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='800' font-size='28'%3EJS%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data for Google Search -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Jatin Sharma",
+      "jobTitle": "Full Stack Web & App Developer",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Lovely Professional University (LPU)"
+      },
+      "email": "mailto:jatinpanditshv123@gmail.com",
+      "telephone": "+91-6265465435",
+      "image": "https://scontent.cdninstagram.com/v/t51.82787-19/797101961_18117720058978512_6246696845211304667_n.jpg?_nc_cat=104&ig_cache_key=GInPgi-QYEFs_F1AANuCXy6vubBWbmNDAQAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=lkbC1wuO8LgQ7kNvwErnbcF&_nc_oc=AdrMvWTONP8Yve3OQhOH1lHWS9YVmfPYYrF0WckxrSbu3tykFxUpQ6t3CzjueymZqZ0M_kji-T8f7VGr091aWJmR&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=KCeFFPUra3rOfCTpR4yZ6w&_nc_ss=7b7a8&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYdByyEOUZjEE2J-w6T-ZwvrrVGnGi0ozc4pyoqNpZ7hw&oe=6B3840CC",
+      "sameAs": [
+        "https://github.com/jatin780",
+        "https://www.linkedin.com/in/jatinsharma26",
+        "https://www.instagram.com/jatinpandit_jii/"
+      ],
+      "url": "https://yourdomain.com/",
+      "description": "3rd-year Engineering student at LPU specializing in Full Stack Development, building modern websites and applications."
+    }
+  </script>
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Jatin<span>Sharma</span></a>
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#skills">Tech Stack</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn-sm btn-primary">Work With Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="availability-badge">
+            <span class="pulse-dot"></span>
+            Available for Website &amp; App Projects
+          </div>
+          <h1>
+            I Build Modern <span class="gradient-text">Websites &amp; Apps</span> That Help You Grow
+          </h1>
+          <p class="hero-subtitle">
+            Hi, I'm <strong>Jatin Sharma</strong> — a 3rd-year Engineering student at
+            <strong>LPU</strong> specializing in <strong>Full Stack Development</strong>. I build
+            modern web pages and applications, and I'd love to work with you to bring your website
+            or app idea to life.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Hire Me / Start a Project</a>
+            <a href="#portfolio" class="btn btn-secondary">View My Work</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>3+ Live</strong>
+              <span>Deployed Web &amp; App Projects</span>
+            </div>
+            <div class="stat">
+              <strong>Full Stack</strong>
+              <span>Frontend, Backend &amp; Auth</span>
+            </div>
+            <div class="stat">
+              <strong>SEO Ready</strong>
+              <span>Fast &amp; Mobile Responsive</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="profile-card-hero">
+            <img
+              src="https://scontent.cdninstagram.com/v/t51.82787-19/797101961_18117720058978512_6246696845211304667_n.jpg?_nc_cat=104&ig_cache_key=GInPgi-QYEFs_F1AANuCXy6vubBWbmNDAQAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=lkbC1wuO8LgQ7kNvwErnbcF&_nc_oc=AdrMvWTONP8Yve3OQhOH1lHWS9YVmfPYYrF0WckxrSbu3tykFxUpQ6t3CzjueymZqZ0M_kji-T8f7VGr091aWJmR&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=KCeFFPUra3rOfCTpR4yZ6w&_nc_ss=7b7a8&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYdByyEOUZjEE2J-w6T-ZwvrrVGnGi0ozc4pyoqNpZ7hw&oe=6B3840CC"
+              alt="Jatin Sharma — Full Stack Web & App Developer"
+              class="profile-avatar"
+              referrerpolicy="no-referrer"
+            />
+            <div class="profile-meta">
+              <strong>Jatin Sharma</strong>
+              <span>3rd-Year Engg. @ LPU • Full Stack Dev</span>
+            </div>
+          </div>
+          <div class="code-card" aria-hidden="true">
+            <div class="code-card-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="code-title">project.config.js</span>
+            </div>
+            <pre class="code-body"><code><span class="kw">const</span> developer = {
+  name: <span class="str">"Jatin Sharma"</span>,
+  education: <span class="str">"3rd Year Engg. @ LPU"</span>,
+  role: <span class="str">"Full Stack Web &amp; App Dev"</span>,
+  github: <span class="str">"github.com/jatin780"</span>,
+  projects: [
+    <span class="str">"Gym Management App"</span>,
+    <span class="str">"AR Museum Guide"</span>,
+    <span class="str">"Review Radar"</span>
+  ],
+  openToWork: <span class="bool">true</span>
+};
+
+<span class="kw">export default</span> developer;</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">What I Do</span>
+          <h2>Services I Offer</h2>
+          <p>Everything you need to launch a professional online presence or custom application.</p>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-icon">🌐</div>
+            <h3>Custom Websites &amp; Platforms</h3>
+            <p>
+              Clean, responsive, and fast-loading web pages—from personal portfolios to review
+              and discovery platforms like Review Radar—built for every screen.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-icon">📱</div>
+            <h3>Full-Stack &amp; Interactive Apps</h3>
+            <p>
+              End-to-end web applications with login systems, dashboards, and interactive
+              experiences—like my Gym Management App and AR Museum Guide.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🔍</div>
+            <h3>Vercel Deployment &amp; Google SEO</h3>
+            <p>
+              Production deployment on Vercel or custom domains with Google Search optimization,
+              structured data, fast page speeds, and sitemap setup.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Tech Stack</span>
+          <h2>Technologies I Build With</h2>
+          <p>Modern frontend and backend tools for fast, scalable websites and applications.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-pill"><span>⚛️</span> React</div>
+          <div class="skill-pill"><span>▲</span> Next.js</div>
+          <div class="skill-pill"><span>🟢</span> Node.js</div>
+          <div class="skill-pill"><span>🟨</span> JavaScript (ES6+)</div>
+          <div class="skill-pill"><span>🌐</span> HTML5 &amp; CSS3</div>
+          <div class="skill-pill"><span>🎨</span> Tailwind CSS</div>
+          <div class="skill-pill"><span>🔌</span> REST APIs &amp; Auth</div>
+          <div class="skill-pill"><span>📱</span> QR &amp; AR Web Apps</div>
+          <div class="skill-pill"><span>🐙</span> Git &amp; GitHub</div>
+          <div class="skill-pill"><span>🚀</span> Vercel &amp; SEO</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">My Work</span>
+          <h2>Featured Projects</h2>
+          <p>Live websites and full-stack applications I have built and deployed.</p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="website">Websites</button>
+          <button class="filter-btn" data-filter="app">Apps</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="project-card" data-category="app">
+            <div class="project-thumb project-thumb-img">
+              <img
+                src="assets/ar-museum.png"
+                alt="AR Museum Guide — Explore the Past Through Augmented Reality"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-info">
+              <span class="project-type">AR Web App</span>
+              <h3>AR Museum Guide</h3>
+              <p>
+                Interactive Augmented Reality museum experience featuring 3D artifact models,
+                curated audio narration, and a live camera AR Scanner for historical exhibits.
+              </p>
+              <div class="project-tags">
+                <span>React / Next.js</span>
+                <span>3D &amp; AR Scanner</span>
+                <span>Audio Guide</span>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="https://ar-museum-guide-4eia-five.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-primary"
+                >
+                  View Live App &rarr;
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-secondary gallery-trigger"
+                  data-title="AR Museum Guide"
+                  data-images="assets/ar-museum.png|Explore the Past Through Augmented Reality,assets/ar-scanner.png|Live Augmented Reality Museum Scanner"
+                >
+                  Screenshots (2)
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="app">
+            <div class="project-thumb project-thumb-img">
+              <img
+                src="assets/gym-app.jpg"
+                alt="IronPulse Fitness Club — Gym Management App"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-info">
+              <span class="project-type">Full-Stack App</span>
+              <h3>IronPulse Gym Management App</h3>
+              <p>
+                Complete gym management platform with Smart QR Attendance scanning, Member &amp;
+                Admin portals, workout &amp; diet plan builder, and member directory.
+              </p>
+              <div class="project-tags">
+                <span>Next.js / Node.js</span>
+                <span>QR Attendance</span>
+                <span>Admin Console</span>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="https://gym-management-inky-beta.vercel.app/login"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-primary"
+                >
+                  View Live App &rarr;
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-secondary gallery-trigger"
+                  data-title="IronPulse Gym Management App"
+                  data-images="assets/gym-app.jpg|IronPulse Fitness Club — Member & Admin Portal,assets/gym-qr.jpg|Smart QR Attendance Scanner & Self Check-In,assets/gym-members.png|Member Directory, Registration & QR ID Generator,assets/gym-workouts.png|Admin Console — Workouts & Diet Plan Builder,assets/gym-branding.png|Custom Gym Branding, Logo & Owner Settings"
+                >
+                  Screenshots (5)
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="website">
+            <div class="project-thumb project-thumb-img">
+              <img
+                src="assets/review-radar.jpg"
+                alt="ReviewRadar — AI-Powered Review Intelligence"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-info">
+              <span class="project-type">AI Web Platform</span>
+              <h3>ReviewRadar</h3>
+              <p>
+                AI-powered review intelligence platform that scans product reviews from Amazon,
+                Flipkart, and more to surface sentiment, pros, cons, and key buyer quotes.
+              </p>
+              <div class="project-tags">
+                <span>AI / Sentiment</span>
+                <span>React / Next.js</span>
+                <span>Vercel</span>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="https://review-radar-virid.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-primary"
+                >
+                  View Live Site &rarr;
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-secondary gallery-trigger"
+                  data-title="ReviewRadar"
+                  data-images="assets/review-radar.jpg|ReviewRadar — AI-Powered Review Intelligence"
+                >
+                  Preview
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="portfolio-query-cta">
+          <p>
+            Have any queries related to my projects or want to build a similar website or app?
+          </p>
+          <div class="portfolio-query-actions">
+            <a
+              href="https://wa.me/916265465435?text=Hi%20Jatin%2C%20I%20have%20a%20query%20about%20your%20projects%20and%20would%20like%20to%20connect."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-sm btn-whatsapp"
+            >
+              💬 WhatsApp Me (+91 6265465435)
+            </a>
+            <a href="#contact" class="btn btn-sm btn-secondary">Contact Me &darr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How I Work Section -->
+    <section id="process" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Workflow</span>
+          <h2>How We Work Together</h2>
+          <p>A simple, transparent process from your first message to your live website or app.</p>
+        </div>
+        <div class="process-grid">
+          <div class="process-card">
+            <span class="step-num">01</span>
+            <h3>Discuss Your Idea</h3>
+            <p>Share your goals, features, and timeline via WhatsApp, email, or the project form.</p>
+          </div>
+          <div class="process-card">
+            <span class="step-num">02</span>
+            <h3>Design &amp; Build</h3>
+            <p>I build your responsive UI and full-stack features using React, Next.js, and Node.js.</p>
+          </div>
+          <div class="process-card">
+            <span class="step-num">03</span>
+            <h3>Review &amp; Test</h3>
+            <p>You test the live preview on mobile and desktop, and we refine every detail together.</p>
+          </div>
+          <div class="process-card">
+            <span class="step-num">04</span>
+            <h3>Launch &amp; Google SEO</h3>
+            <p>Deployed live on Vercel or your custom domain with Google indexing and ongoing support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Why Work With Me -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-content">
+          <span class="section-tag">About Me</span>
+          <h2>Full Stack Developer &amp; 3rd-Year Engineering Student at LPU</h2>
+          <p>
+            I'm Jatin Sharma, a 3rd-year Engineering student at Lovely Professional University (LPU)
+            focused on Full Stack Development. I've built and deployed live projects including a
+            Gym Management App, an AR Museum Guide, and Review Radar—and I welcome clients,
+            startups, and creators who want to work with me on their next website or app.
+          </p>
+          <ul class="checklist">
+            <li>Clear, friendly communication from idea to launch</li>
+            <li>Mobile-first design that works on every screen</li>
+            <li>Clean code and Google-friendly SEO structure</li>
+            <li>Post-launch support and updates when you need them</li>
+          </ul>
+        </div>
+        <div class="cta-box">
+          <h3>Need a Website or App?</h3>
+          <p>
+            I'm currently open for freelance projects and collaborations. Tell me what you want
+            to build and I'll get back to you quickly.
+          </p>
+          <a href="#contact" class="btn btn-primary btn-full">Request a Project Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Work With Me Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-container">
+        <div class="section-header">
+          <span class="section-tag">Work With Me</span>
+          <h2>Start Your Website or App Project</h2>
+          <p>
+            Have any queries about my projects or want to build a website or app? Fill out the
+            form below or contact me directly on WhatsApp, phone, email, or LinkedIn.
+          </p>
+          <div class="direct-contact-links">
+            <a
+              href="https://wa.me/916265465435"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-pill contact-pill-wa"
+            >
+              💬 Chat on WhatsApp
+            </a>
+            <a href="tel:6265465435" class="contact-pill">📞 +91 6265465435</a>
+            <a href="mailto:jatinpanditshv123@gmail.com" class="contact-pill">✉️ jatinpanditshv123@gmail.com</a>
+            <a
+              href="https://www.linkedin.com/in/jatinsharma26"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-pill"
+            >
+              💼 LinkedIn
+            </a>
+            <a
+              href="https://github.com/jatin780"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-pill"
+            >
+              💻 GitHub (@jatin780)
+            </a>
+            <a
+              href="https://www.instagram.com/jatinpandit_jii/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-pill"
+            >
+              📸 @jatinpandit_jii
+            </a>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="john@example.com"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="projectType">What do you want to build?</label>
+            <select id="projectType" name="projectType" required>
+              <option value="">Select an option...</option>
+              <option value="Business Website">Business Website</option>
+              <option value="Personal Portfolio">Personal Portfolio</option>
+              <option value="Web Application">Web Application</option>
+              <option value="Mobile App">Mobile App</option>
+              <option value="E-Commerce Store">E-Commerce Store</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Project Details</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Tell me about your website or app idea, timeline, and goals..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send via Email</button>
+            <button type="button" id="whatsappSubmitBtn" class="btn btn-whatsapp">
+              💬 Send via WhatsApp
+            </button>
+          </div>
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Jatin Sharma. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="tel:6265465435">+91 6265465435</a>
+        <a href="mailto:jatinpanditshv123@gmail.com">jatinpanditshv123@gmail.com</a>
+        <a href="https://www.linkedin.com/in/jatinsharma26" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/jatin780" target="_blank" rel="noopener noreferrer">GitHub (@jatin780)</a>
+        <a href="https://www.instagram.com/jatinpandit_jii/" target="_blank" rel="noopener noreferrer">Instagram (@jatinpandit_jii)</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Screenshot Gallery Modal -->
+  <div id="galleryModal" class="gallery-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="gallery-dialog">
+      <div class="gallery-header">
+        <h3 id="galleryTitle">Project Screenshots</h3>
+        <button type="button" id="galleryClose" class="gallery-close" aria-label="Close gallery">&times;</button>
+      </div>
+      <div class="gallery-stage">
+        <button type="button" id="galleryPrev" class="gallery-nav" aria-label="Previous screenshot">&#10094;</button>
+        <img id="galleryImg" src="" alt="Project screenshot preview" />
+        <button type="button" id="galleryNext" class="gallery-nav" aria-label="Next screenshot">&#10095;</button>
+      </div>
+      <p id="galleryCaption" class="gallery-caption"></p>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/916265465435"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Chat on WhatsApp"
+    title="Chat with Jatin on WhatsApp"
+  >
+    💬 WhatsApp Me
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

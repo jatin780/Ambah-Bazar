@@ -1,0 +1,482 @@
+{
+  "shops": [
+    {
+      "id": "shop-grocery-1",
+      "name": "Gupta Kirana & General Store",
+      "category": "Grocery",
+      "tagline": "Daily ration, atta, tel, masale & packaged foods",
+      "minOrderForFreeDelivery": 200,
+      "deliveryFee": 20,
+      "etaMinutes": "20-30 min",
+      "area": "Sadar Bazar, Ambah",
+      "phone": "919876543211",
+      "upiId": "guptakirana@upi",
+      "rating": 4.8,
+      "isOpen": true,
+      "accentColor": "#ea580c",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23ea580c%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%239a3412%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3EGupta%20Kirana%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "shop-veg-2",
+      "name": "Kisan Fresh Sabzi Mandi",
+      "category": "Vegetables",
+      "tagline": "Farm-fresh subah ki sabziyaan & seasonal fruits",
+      "minOrderForFreeDelivery": 100,
+      "deliveryFee": 15,
+      "etaMinutes": "15-25 min",
+      "area": "Mandi Gate, Ambah",
+      "phone": "919876543212",
+      "upiId": "kisansabzi@upi",
+      "rating": 4.7,
+      "isOpen": true,
+      "accentColor": "#16a34a",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2316a34a%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23166534%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3EKisan%20Sabzi%20Mandi%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "shop-dairy-3",
+      "name": "Brajwasi Dairy & Sweets",
+      "category": "Dairy",
+      "tagline": "Shuddh bhains ka doodh, paneer, dahi & desi ghee",
+      "minOrderForFreeDelivery": 120,
+      "deliveryFee": 15,
+      "etaMinutes": "15-20 min",
+      "area": "Porsa Road, Ambah",
+      "phone": "919876543213",
+      "upiId": "brajwasidairy@upi",
+      "rating": 4.9,
+      "isOpen": true,
+      "accentColor": "#0284c7",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230284c7%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23075985%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3EBrajwasi%20Dairy%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "shop-ess-4",
+      "name": "Ambah Daily Needs & Medicos",
+      "category": "Essentials",
+      "tagline": "Hygiene, baby care, ORS & home essentials",
+      "minOrderForFreeDelivery": 150,
+      "deliveryFee": 20,
+      "etaMinutes": "20-35 min",
+      "area": "Station Road, Ambah",
+      "phone": "919876543214",
+      "upiId": "ambahneeds@upi",
+      "rating": 4.6,
+      "isOpen": true,
+      "accentColor": "#7c3aed",
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%237c3aed%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%234c1d95%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3EAmbah%20Daily%20Needs%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1798533052200",
+      "shopId": "shop-grocery-1",
+      "name": "fogi oil",
+      "unit": "1 kg",
+      "price": 220,
+      "mrp": 250,
+      "category": "Daily Needs",
+      "inStock": true,
+      "image": "data:image/webp;base64,UklGRpg4AABXRUJQVlA4IIw4AACwqQCdASqGAWIBPj0ejUSiIaESbGx0IAPEsbdxpL5b1zBJt3/Zjsl895m3JPWb6O+4fsD/Ae6foT6W/6Hmn81/7//Efkb83f8B/wv797ov6t/kv+X7gn9K/t3+z/v/5KfE/+2XuO/bf/kfqr8Av6l/X/+Z/e/dz/zX/l/1PuO/sX+I/8H+d/0PyBf0r+0+tz/0PYg/tn+y9gj+i/4r/reuT+3P/Q+T/+t/7H/2/6r9//oc/ZP/4ewB/4fUA/+PWvZPvI/m/75/d/8b/s/8L7Y/9p3uOov97/kvUP+T/cv9H/ev3Z/xPza/iv+D9tHpj8ZP8P1Bfyr+h/5380f7t8g33HZt2y9AX3L+tf6z+2/vX/lfg5+S/33+T9UPrn/yv7t8AP8u/nX+c/s370/2r6D/23hv/c/9/+yfwA/zf+r/8T/E/lR8jH/B/pf9V+3nut+l/+7/kv9Z8h382/tP/K/xHts///3LfuZ/9vdg/Zb/8DQ7CQ2xcN7hz03pYogYP9WnpyGKaH0/ZtIbYvETpeInS8K8uhQ4FVGIMpz8n/5X+cPs7krEMo/9tnYnS8ROl4idLxDOvL/XSrVd71mbwFFHtjJ5Olf89sXiJ0vETpeIl+UQ4PaVf2InFoGkfCUVdXB3okc/3YdLxE6XiJ0vEJoQQsspEHwYkbFWy01KjeSvcfRu2MLB9kplKsUnn/Qi+oC4ygiwlBFhKCKaeiFhzU9Rkrvh9b8nxTT93L5e45XT52YhZ9D6JqwN0vETpeInS8J8kfOuWn3bxI0r8Zux1Zqz3Yeg6gBQD8w8HaJGk7SbzvwbBosJQRYSgjGAhQaAoxOxzTE+8GOYAVUBPHfp4j82kTPX6jFT9lGRKIDtrIROwaLCUEWEoJ6XmFKz6FuP4vlsvUWB5gEALR9sV8/0L91zXdL0+PukgKVwAsx0Lg7MRYSgiwlBFhX3B0jSajTBxt6YeBO2BkGVVksb5/rHAX8fhdQctGHWiyhhKCLCUEWEmnb+rHTzUm1+2PjMBGOSnRQKq6Qd6KQT40LmLZ0SoalQ9LrWsfmPALCUEWEoIsJMQQdUQGIZQxzDWaMBHQ85YZZ+/b9NAY6IBOcu87d+8CW1NNjC23Ingn8e1WsISG2LoeJ9o6faHhFmRE0+C4fksMt88ytiscUTCF/TVd4ye+LL5G2jBhW0rBaZjbF4idLxE6Tm8/tL6mAvOeaqGYu7sI01ImjIaWFEhpbMjHm+MRZ2ZMmauI3vgymy8e750vETpeInMNiJbYkcJWMHZm6RHRKtJ9q7mnKoLfTDrd5HtNZxLqw0QRyxWDfYvETpeInS6nY3uiCwKlCZE8gbD5jJcXCHCZN7PVfMrGcwLyjQlFNPjlKRM5ij/bJzBmkjmUmLxE6XiJ0uiKDHBoDtVXGFtCaEsV91tFKUhUcZdmZ3FCQyUz+0QMyzU8UTFa6wFz9mUEWEoIsJQDZU9VQ3WA7A7OwVuqZdH9Yc7MrxugslekTEAJRuZehjIwunn49qtYQkNsWZsnTRjg9hgIGSVPCoRzcczSnjEaI7+1z5aaEujsd24sAzldjHx0vETpeInS8IsA8gOYVkCSzcOBRBMQHft7YnDiNm3oymbgh2izKIbQlrEo3GR9jlHOl4idLxE6XaTCYp7WETWtS2bp/jaY1lHnD5tbUhIWbogcPP/fABCobv3Xo70LBYnZzY+aS3Ew+dTVGCIbYvETpeImlwrFHozhvFVkq2msuaYlC26TakO25gFxnfAuZNIt+col4urFchuuN1bk5vhDaBgygiwlBFhKCY6W+BIrJD9QyllogKsknpscRYSf4AAP7/7LFAKQMglqh1u/xDO0c0Wi/88p7FIujJYSjGn0rYbnSwlF71ZAP9lr4wv4+t6VFP+3xgZMw2T8Iw3lJRehnykqSkLHUVJ+vyEc/4FWrz5ez7w3wXmwAy96NbU8///Bo9W3y38REff5y/wuinGTL/6jTeF5qdrdU16nWq2/Moi9kf/Eghh64bq/UIPWjNELabwXT7j0+M3t2yt6AA1pCSjysQUNMnq9z1MPsQrSnNVU3CQViWyDZ5TWMiqdnCeyGGlrbNeSMlk+QUZ7hAB6R/f39HOVMZHIDvZOh3jxgTcFpMJoYCXWjqEjVimgMA/l8VXVKCBrAqpGfSJ1FHH7a/A9iJjfLjfX7x9hX/vVFPqoALoNbo7GIlvRDELyf3HeHuBvUd2Eyqo5O8MgCwPjTHr+dma3C+g9YiQdYdF3T+YJcsFbl6d//m7HZrYFgj/bxQIWVMnCAXZuwNFyJtk4ECFT/s7NwuEHUQTyDs6fsFFFwX+VWuoP188C0HcCIcknAXmufyYbfY1qeHhPz0zFPCbAoDk+xrDwsfSqY1dhfsX1Wqbr/U4zCetpUPIxHI2rT97ygXpSZQunvydF4ubtXW/oGeXHpejrq0JdUjjVdrvizO59HozS489/220PxKB6mTfbl98Kv2Uu6oJP7zQKG8M2zdVgv7vbqAR4Tl8+a6iW6duFrrqzCZCRPEKPz0/LLPu2ala2I3qinFGsyfOTYX6rL7wMsb2pJXZiRj9Mqmcf/qH1RKxp8D+CnLsrhHS7dtY+MmlbVB3ZvVog/uZvWCng2mcF1dnJqlybNoO+xzYEEJWetJR/U7rpot4TsHNVWgMYotX1/eH9H+pRFf/ZghTYKtt4UmTZLA5k59P4VDSEBnEH1115x9Lwqu9OMiEaGP1EV1K4APUOqFBtkI8JZb/YWIpwKwStlEQTMjsDbB6wUeo4TEAqRNi3ivmQjgI+I+h3AHhqKFs7+yXP9VMagcRo/rxIGMXP0PLTXTjRjGOmt6XSVl2ldXhFAIz3p2669RJxEg0vKC6H8zIiZWQLW+4Ky0a5rzBly43ssJ6EYStKX9279FJDVSjb8Z4omPYEJRewjfjJ5yRlLAJdwSFK9Czpxv46d1otGxQk2xlXYB325nxc+nkmchvbtSVRo6W0DSewwDAnRbDAH0kq9ElwaxrORgumC0tLeK9bNvdYej7c1WVh0AF1aL5PgzUbgEWApEEnlZgi8oDdNs5AwiufhXZ8kkIVMH11qy4cH1/jiIFoU8O8t8csKpFex5kzEj3n0qme+jzWJwFn6IaSuxn4vnnCXx5kBarR6tV+egCFVtLZT40e9dtuy91QsO+YZDX9NKAEVWtdinhs0LZlG+roRK4wjhPZ9foPPWI4VZhivmrn08A9JOY0IpOGhnj6L+y+hK3hgpECe1fpFBDvginOHT7oJdZqH/dMFDW7YAt5zk1xeYA83lYhLrGS4nG3+uX6vr5W8eXFEenpEDYVrB3ttQsR20jJoiO6BridEWDK0Bmz59o9qRbalIB8587w/CF67WJ5LKc3p28OQfPcR6y/3OBwNDAO8sr8fCBxHKLA7Br/9gUOdFm/jVA8IXE4B5dF65Y+g9p6Kuw6xXFSch4E1pLIL/SxkfGenOjZhK+xPbEwc1ijv3UMv45YKIXvZUI6FXSEkAxIE/l6OmHFNNrKlnZAUJPZPLaHJ8u35fimfiZcWh0ZHkHNRTm5KyPJ321gaW23cOBUF/2raELY2SFvJe/gVT/LJYjql9ItyPxaPGpop/J2wL1N7iquDzVdvODC3eTqja/1SMHu/uy82ebhLB/yvWZBYnV8wbXZBmfoTzxA+Z8ubWfx6cFOBf1LzYkIXNjW0Ovi3xOCfR2kTJqEIcpMWk+xKo9bIrSjnZ3KZ/6OzAWjK7dtKkZYFtAAgz9OrOIO2KJ2m+TDkitOKdqjINMgDQGptSAFNE1wBk3cD9yD7hD66qKmMzDcu8AfuLQvVaP2dyHfw4lwvKh/G/Te4e67OnnlvGWOV82dyz7RqFY2w4eHZpEmNahqidH8aM6EqpLNFSvclQwHmG3O//0ZTPuMi7DyqiLUkva+AvTe3Ujmz9qZ6gsU67r5n522/vCDZrAni7c4koNfr9eBQQ3sm7vYwxXT+na84h+Ddi6QhlzJ2m64OYqFZ4xkHz8VH3qDrAnb0I1aQ4xhS9ThFR4ZFW19YHz0228PQVjKNT70TAs0TS2apkNMVBQleHKOb21zldNNo76fsAfjA/Qr8IXdu//nw+q+x/FbH5RB9SyLVnzqMqQ4zAgSFyA20HN7VSob8uHMSrP9XZgu8QffqjA74XlBFGxlc2XFRmv7H52Aze+CiDnPDF+HsXd7lxinSgmkfX03aFa4PeV9Ewn8SaTKaCWiQUBdRooZi1HHa+nMe4tPdMB56V25OOyW+8uJll8CX8DSjlgngStkxukS3k1yVNNZZEK0+gmAwWGXHHcHfa+L1LQctB1WkWGlTxYdib7IOZNTqr9kVdcLyCIbLh+dRwpX17eaClKVyaFzFONUGlvIjfbQLg6ZNB7POveP25TPMQRu34GWm4lvOGhNqYl9Gh4l0mFhZg2H3mfUB35rwmxQqZJ4CR9BsWVNABYt0LcElIvCZwnOEyZIHnz81npPnMPrhSjl0QBZOTiLSGc6MDLPoWL0SPuEJCHrmoz+tKiKnu7Ll7u1kMHJ9jmkTnJIwYHhWG1Xep1ThcSEH4MCA/ur9jFa21vNANEfYmTw3NSiZpcVydLVxklOE6CmWX6laoXydhSvGnPG6eFvI07ZN4KsHDZvlzoN6d7DGmH+XFAiWYkdKryEuTyT/ytWjnHuhJkQwHEFBLEN1L/2qHizzhQ5VcVREsR5CO1c+eBLupN69NfGd8EhGsuo0c/O4zQ8e5juRHAF8eRXy07kHuY2o9j6rwHC5aBH+0aDr4W8jOGUVWpbQWN/zLarzxdQxDFcrql2EFrqPsSTvsbDeS1qrVA+f/5Frb/oWyrhmcFow8UKFfBRgcMuisAhstsUX9EyLAAXM+R+7yNDG6BY3kDDZXM4arBi4yZKOAEXvEhUeGKa7OEkFkW01f94G05g8LcUTdzHf1rrp+7QdunyfxDOJcFOp/OE/9mCeUUsv6hVkiWJ3KRbCSvPbSllCrxqD7UZvBIW/rxDSKw2hkVjqAlhoEE5XA9KpkWc6ZLA2RyU/3561ekLY0acE4xRa3jcULV/K8Olm701I5IAhvrg/Kjo0cHEQrddLLPAvCPDQoj2FauNE+PCdLOM2WPmH7Wi2iQarfsv+b4p63oO8IzjdOo+nz68OVhYgQ8+qnDX9iy6OjTb3cLjdbY01E7AFvy9UiNPnSfdEAEEe1xkQLH7GIIT5cAlFE0t3nrX8qxbqzTzNvWKKofwnaN5vPpe5EdUtcFEQJHh07CEBWzfSYdJcaP7BYNmMrBEDqZcDTdWrTN2B6YAASJ+d3ppe7gmDrtMKL4CU2+rTuvHaFm6xnqbEpNsnIoQFBTsYsa9HKNeGFvduNkeQSSe6ywUwxDFKakUoGuj7S5lpi6iEq3xiZPzQ2Kvxo0YhBUwHgi/NJTre+mDbz7vL4cRD590qWtw7cISRwgesv8pz1+2GmH4HL+LWFmLXM7Lccr40vSsXMF45S5/HSoEc9I+4kLfnCqeD59fJLvVOs/vRUth5dkvZEaf1aootnuLFcjxUFZzRqbDexoN6rD5weKZoz9AHafefSpMzh3V0ezBB9s7nS1t523i758MUSCTDj4jqDLYaW9ban0/oDC5avmcGYiH09lmjDgcjQRY/Mc8az8IEdjXiwl0tQTGW+fOF8Ve0tVzPnYbOYgawvRrDRavuUPFmcPeTHlmOJhD90iS6w3yewh/It6pjHwx2IKg1Kg7TLE1Wols0SjkB6dR3O3l74tViAs6oXsEpzPQeXrpX2s34Edy/wTdXYfi+OgpKVysf3xwO1zWa9glmbeM7oXKGppmvpDCCdLeyTG24s0MzDQYY2AFZ2ZR3bXZMVTZ1kwwmkeaCETc3rn5yQacGgYHQoC2E+YX4aJPEfn5nUzOfaH7gIZiXvwTMhmUOEPtVdM6ozxGzhDAkTlMOSbKwuW9BsSruEM7PiKEIrLvHS3X/WSKeu1KilU+YesJWEk6U1TdBFwPNwjDKrBsYWKbRF0bRgWt4TsrJQqPwDNO3XB/Ezi5dl/Y+h2/x/9CaN9n8lXUNx/nghySEy+j9e5o/VTGANBEnLoi2hywGhN1MeiUJjpSDT73kVc591e3gB32kyufBrd/40MlTZLetR7iqr3dgocisU5rzvkc45eYjY7fWbYeHNE0Zd/hS7mbjMOqW+b/oRqAl75EE3VMTnQy4auIvj7HzYTw1z+4sqMVJCpSV9fqaj9skyyO9KPKw25p0cLhG+54MCdW5uUfQz95yzvSNh0vzgI2MGTf6y2bryyeKiuTCkaHNz2DzwmAnqp5DgtULYNgxgnVhm2vKUsaE6G2oORCsYs1ZTzWdY7cTa8kmGIZVcms2/ia6+nHcrFImkl2lGRn2w5Lllqub6a3NyzYgrY4/Wf40CqH6xKAU5uF6KsnUAnhevhCYXhRaiSHWGpN8P3bk8Drc8p5HL/rhPKups64FuKq62mvJU4UVJFcDjBeq9TqHQS86x8cqUY0ZK1riTp81UzQjiiivrQr9c2bbQfCSWsQCRMBsYWwMmNw113Ku2dp7aFF0Q2idoh2oxKpjZSf1SW6bfCsHk8oGdWxs1T0Qm20dAIbHGl6qdoVc9dt77tbSwfwEo6nEMUv/oe2kjxEdqnkA5S2i3F7XPoxyIPbMETfhsIfaeKzOBzShLWJrDTI5RkniEg1Xld8OkRh0sjg1gBBjYIxquqXdSXLtSVQYcyDLx65pzcWoWn/veQXnt6L3ooCUVtcwxMaECIyzQgO4yGfKtH1vrgnQ668J1bwhMM0gMLT9M0LM6Dqzg5U1sgFqW+qyEpXUzH57We47jZB0dEOYXp41G/u2fguDV3dMlsu43patUEzQyUcsshbZwbAtzeB+YD724yr9BjIXayOFJW/fy4eOb1G9rJ+foe6LqBcMdZqseg6QFVfzDAyxIC3y+oaX7KZS3g07KXdOliUo4pekzZEZh1uzSQs8W60zeme9cEBsGs/0YUXmgwOpxh1T/VJLvd7ksZUrsHBKLcjptQI5Zx3wr94DJo6Bb8BfoBCXyShtuLb3za5qIf1bNBBKgnOBl6y8fPkOxTmCMxXnX8C0+MINONgRXpFG68B67R/fTUoR/836iMLRqoUOrnfhgHR3JucnCac5v0m9wf6D/IpKcPk1QGA2CrSK4ElgAMXL1g1Sg/hqKf1Tv9n/8FZywiWlUc/Dl99AixndS2oGSwBYhbqgw8MuYlwRPrsl07zb6bobjd+/onqfUwXVZgBf1KVCd5yhXMKDj24et48tMF7snAyQb9yNfDe/Sb1lK8V6fBix+JxH3h9+IoF7f8abodwmQjwTIvZ8lfHQsoWqmAE+VNEpmDfnkx5QU9L+6586h91qPvMjZqZ31eUZceuHSo4xpEAqQixjqm1/70nLZWk662NWuxuMd6EP0Hcb9wfT+8XRzFuKgjFfAQvKVox0XS5AcKZNjgYdQ3Z6K+tDs+/r8adDdj5+i4YiVBIcrjcLS9YPPEI1ubsdWuXGOo5NHei1BaSSmIJG14/0tfAyYt2k6qGx2Xt0IKySsCQrBlUUmz/LGy1a2COcpzJp97EU03b95/qUlZ9WzpsIRyei1S81MVUuQnvsedxEXWr0rrIsQEuLatjuegXYxvUBdifes0HrX5YRHTKM2NTRqdVnXJQRVJztkDX+gMwwXHSAkMRhG3s5CxCX32RGycn5f1m803Uq0WTwqrqPpR/Rkzpxv6Zkqio25MpNNUzjTUxNTGiwU0jRxhKIXvY4rEk3mF/cfOQUQQAQlCYObNj1jK3vZzLkd5oZV3aJw4uzTeCXgDOQvr+Ig/BXvZMHFvAuGm3t7LsccF2HBp34c5qxWS11vf/9K+mANQ8V9xlUBgHVjCxXDe9vM9UrxyTRN5k96jFOBUSGFOvlqpwl/345sicCepfNltevZmP8KLp1A4TfDm52dStHlM3AA2QUbdpCS7oT/LAb3yxVXSfj+V2AFYOMxUbKlU9DpcjCxy1WL7bxR9PEGZLu/awFMEImlVmtEKS0GXIsWt2RLoRhxF9XtBO+KFsHKZIq1ZcrPVpdpkxlUCGDisvQi1uGwfjef2h0nqYdDA+1UzonkmVIH6kC4u7ED66xiXI5kiGIwp2Lna5ZGKlacPJ+JwM9Zu0hcdubO50hTi4TvliVhzzeORp5Xuv90PYfALUQouPrz+zqfb6BIjFzTmJ+KgeukFnpke44v3HG72HzpV6Z2647ob0dJGbUbfNL/ZM8KLtFui/odr1Mk+J6yb4EVZSt/Mt8ODNx2mvyN01ZsLzXlofiVyp2G2/i1lK/LW0MttfBKwQvrrjqL3t1M9/PA8WSNYRU5lrA7SShdqNitmycRB3VrN/sjLfoZDwqvGGTwhfWL203Ar6GnjBXII+o/8sZniKXlSUGM8FMV7O1FswuePIQeD3E24PdFuHyDLjA9Ty7PR/f2x5R35OKqToz67fcha7sfDjf8Rcj0ag6iFfJvmRic/RGTPq15Q3AWx3tww2k2QSI4OmUV9LMCKYpZlb2mHyxUEwCWgmOSGFDiChPa78S8nw8vhJQvT0X+/FWLo4YV2dKhMumZVZb0dMse+a4f1EvJdOGtfUbhi4b5EEBgbyn1CbJ/4gmJRFRnLPA7eiPSPmZjWT4lvtZ4D2Dm15G3iPoJjPMhMv99d/SgcUK+asUgRVNxOecWRwub8QnzD6ebYQ3lvZP4ejzVxgg0WZtZk90GS6Ytkn72KsYF+sJ0Bny0TTQWFoduxNKFfBXmjNJgplSCZivJ7GMCvDjg/P+vyhfqWJbqs5ld9YhwNKBKh7/k9c4yzRvgDW0+Zq3bprNNUzT5pfFSVPXuAvuIJlQgPBw4j09qN8ME81o1k5SVF/d9dP6UDIkXOh4Y9wc+3D4DzzE+jN9bzJT0f2fh73jS+kpY+ZEVVVY2NZCRB0vdtJYbVIzqkjmsp4GmcROKIcugRII/KjwEHVLo4yaIv23S56RLAPj/EdAJvXQdoqs4NGOwIj7s2V9cYyRYMYJJprMQYod1UPKzkfdJ7o+VycvgI7u2/otbXkFUOVmnm7x9lqo/0jFbfWnTxwq2SGlYFqkFJYg7yOFRAMsrgVI9+uOom4LbXzB2YoSnxrdcAVujD4E8D9F8YVKTm58HK+0grTQ+XpE1OeciXJBbYYJsuDXMxn4HQ4FtUaZXLlhZk78oAmOXjHzhsW800j/7CZTLb35Oz/f8DPqxoYgFyHbD0PefBi9MIef3wpN7jwhlraYs3P61Qh/xHHUi4DeA2Ek2sMmGiNxbOK5wkNvZALoL/EAF2BVNhTvP+7fesq8dso1sNAoHVW8t6dfys4ZvKWgGTDAoq+B6zZ6VaK21UaOo01kLlcFeTItSX4v97zCmT1FDOrV/0FcBbE1u+45FX8J4T9WB1jCOpx9QR+s7k6GYNhR5EYPFkl7PspZCOlS6zVjZoF75FEm+8KuuRwHUHVTfF2EJKWRB4ok9xqhtzOBwP3Hw4GO8tHvtjlU5bC/6h5AzzYuSiDNFyacmy9ol5tvW8IvhkcigXLkfo7SANBKrOn1tg61f73I61uTgFJbV1aPcNkNV1NRhYNhHVCmZXc7mEiLS+EXCGrZoZYmC217Z3DaqoUmLa5cSOfr9AWRMZagGf7d5Q6dPp/tFojNODt+zWcemKYAp6kEJdGyccIE65ICOcRAAT9nkctE1UYeHfozQEB/2CTeHQatOvWW6mLZOXADgS2+ZyCBJITMmwOuM4CnmrZs+rYo19yVR2ihvROpwDVPs8a3/EtowvUAWju2C7KuC0Y3+JOa28dMQ1DUsGoRpdcg8ZJnWBvzwW3SKRWvCmYI70MAOYLX0xkae2sP3GtqtqpnuNUn3Az+YjNk+JGwcqwqthzt8vt+iVM8KOEhM3F8pwZK8CLR5Zg3SR4suZWf/iSAYl4yNLIvgBxa1u+3ob0/vAv2I0zAWMLa1v60wLt2dZKV3BHWk3+cEzlrpS6p6NP98Lee25GgFhbyalQE1+1nlnp+u58ytT6OVPh9LzC1S+Bm71AtMLaJXO67PdihJ29Y2/hD3pYSqmLt9bxsI4p6gaqGPKl1xlG73ui6WAkMvFMoGlDaMKKiKDpELQaZ48azFf7ZSkWlL8LidWtsmLo6By552gq2W+GADb4f2p4JWUZPfYjfolXh7Byb4vgLdwVoRmnQdyOvVeUXdQ5XVZVLxNJ2IBFTYrt6qbL0u6SVKB/ZnFmobNulDRcmLOXPCjQ3hIDKCcTLVOC6mrzB6v2+7KAjbrVlkx2HcB7Uavv9q6uFL4Znh7oXIIHkQD9ZtoQ2pcvTrCFBcWN2hDFKeS1vPXoxS6T2m1wf5ETeQUITQZ6TWpwe3caNwMwUPraS5TFfBzXtKmWLdiuHFzF8F8ue5rL3MZp3u4XXDIyJQEJY3n9qO8IzxZYZH1Ulf8Ml+V17ViSGuU3X55vJ10P7Hdp3n3479RadRcVbUmjCkDlyI9d+2SSZynpKKPb179OcQcmfKFR47Zp8BGaF6iYBL/N6n8T1CVzp59DzPwOo7uaer4qwIv4iJNf19oCS5rbZn+9+c4xNRxblmw8ffpXirqDkne7t7awN0lm0lc0Y2Lj6txIZ40gRmMiBKKbhtGF/704ApUAaVCrsw6GVXQmMQSCeBVvZPSQ+X+Wy/iwRzy7cxcOAf7mTAM53S+rXjsvk2K6SHjmQFgSBHjGA1tF12XPW0Wk1egp/Me3mow8/DY/eskoUJ9BqPN9jYxZvLZ2h8JO+QrUFhGDMYAPiy+RHtEcSo8Yz/xwY3/C1AZ1G/YhNw4iQenqF27sIuCvxaQ7Bqp+UOPzpxbyUTsyELkA/cYU1JHOhyd2OgT1R2bvJyKB/+qGFaSOduErphDWN83rucD7ri94MO9cbETFzmmWST2LO9tGBuzvrnCsTW5Ezhkpt07RJUPBckTFWcdCsWRBu+6kyVuTd2YgceXc5Ab1ITo5blLoMakb1SM51A7owaOPT+skLpASLQHh1E9xhfrpvxkEGDHyWmMBbJzDvXnvNKZAoKVbfkHxXLuZBOdkFPdG6F4XzuKHZGQAwq3KDbGNYAcblnXmY0Bp8dRIEcatffuURXSOs5B4hrZt0EJnNhaz3//SAmwaFlSwg/qffo/rr3eaJMjXv7FSqThczguYNPedKmnF1jBH/qGipXybU1UTthsqeJ2RhWPX9AMntilboo/cl/n9J0qlsMlf6yfjsnH4iYUEzUa/4oWSiuBNUHbS0k2H24KXl+KF3g/h17Eg9U7fQ7O04hYn0hA1oiLc+Q074l2yPR3fdZdSCfM79IUdJpc3HFUL4+ZDg4gVoze7kPFw3fVtZIXOBlsts4nz57Kh8L8WG3XdRV3zbLYuVDF0CLc3RfelHKfybLRUG0DxoV8kMai5y/xsfAQqGDSxGJp2AeD0Q26itwqLA3953Dsv/0BbJnMbfoET9dsfd4QRa33alIMYFsA14Cn12SmiieXuvd4SW2LxVaMI5i/31DFJvcf/tTzEIIdpPvGvw7tXbQ4lnSKyL6RZeS2j2afOLq8b84MH4jps0x/2wVgjj/Gou43RTRRq9Xj8U6bwNwOKlvVc0+gpMM8ap1gyoHeDZDoaEScd9tbYhSCZQWZfBUL+gosz8bVgTPTY2eHc6Psms5t/baOTUoGLXGGM/Io9RcAazsDppWhBDRwRw+neh1myP1RdJxzdneu1n/NmUQgcps4jaqiUxGH7isEEKAa+Iy68Ou/OWDjn5e7Prjq0gyh7yv8EKHyNdjWcDxv7x2cFjuV8VdkO/ZXcFR5+yDpEdUAMf/MbatNUUzqHl6nKX9fltK0USEdPR3tMFmaDa2TwAnKuL8WrvgkkIDSonxyM/zrRgP5BpyJxaWuDtVWBWP/bzfvAdsM7+RVo2IkG5cBN04UtJKCFyZ4YaaMv0wT1wHGjDaF8hf+bR5F9YruoTjEOOQvVkyHCUak05QTXNuhItQG2yji8b3R4SgZbO/B0ZN3geq3P9aHVRa0ZPiF4tYa0LYgWZezLQMyz0qS56SzsUsN2KhhfTUtg5mdTA4KmNt/gPpyREF4Jk0Z3sFrm4ynxaeJge+04OdOt/+b4CsXTbmRF/BSdw5oJkQr52HwNEcglYOxa71xrOtRO8mvJHTWiZDHEkyxS6OAwG5sgF4qO3tdccxwzhfhrxIm91h8p1BI/CHeGuaZ55WBce0i84RXIXb5F+nRGdrLHwEhnYFqQ6Y/jO2ucceQqCZuf+rnr6UOSWWci28/ylxMb70qVqeROVWicyPrYgFjkgau8gG4w69FEz1TTwnKRAaUVVTfOtrO6NECv5ZvpcMcc37oD7BRaM0mO5DZ/eAhnCZNwv4LYRMEAwyyAtGn1DobwvDyOWqTW6OZp2e+r9unvMw9xbtsnmLWKBgR4yzHQS3WvQwbV/A5JHtPB9wNHwzE8CL8kjo6ce5QQhLeuO8LkP5ZgxAy/NojTd2DIN066ILa5fq8CiXcjpGk5yHDrXnPeI/t/gV10whCGLYPR80zUQgPEgwAZiNvppoWLmHGAW1rbUDsheu3VrHX+rQblxGSKLcVJCaVmQiJzZf2Vps/jEavDGLB6JHS6k2ONUTeYGm0RjqkJOhMuhidIc1XewEw/MVLdT9tXOuGX58txKxkUPbLiQxmQj1dcCYlt/2gpRwLpO8pTu4mxCoW9VQfnO85u3+QT1+O8NlLechjRAnSbP1c1d16jFBuYNyKvgiRI0IHbeQmcw4bwV1RaHjYWnUZD2YKKXmmERtw15Yllp4O6dWfGLo/buTqQOL8grgqbLYYu6oghIYeCdRxdsf/a5si2HOhGbWnZzqN1Gan2ZRtFoj5k97Kr3xz5/xmFQXaTP/4jSb8bVYAlZTy60IznDhKq4mRiEmh1ONKe5y7c5yuXygNaaA5S7Y4CPxZBIF1PlB7xrzdkOjqci9j9yUXTv3JSYgwgMHHWXxxwobSFs373/yaAJWnEY/6cfQWxTrt14WLz3b+lDQvXXMNnrAssVYeu6TtVJCTbcrwgXR1XxQXkoVTh6O/SLsWTIT8kCz38k4f7dCqCXL7EyJ72b3ErnsdguHW9Go9ufHzpVJZh+ct038MBUkvV+UEOBpOBkxYRj6iN+nmxYuO22h8apl7MEEJ+qfRZdnoWwMD06kteuvPaF/P5YfrYIjZNge+wrh4IdMK0xdoyDLsgOsRXiTnWOexVawWWx8xDsesfpaGtocin2G5jBWn+nUy6flzTvG3TzX9AUAU7dsBIRess7EsAZ6NZ7c1mUi9IoSUBzOUZkYbO6/fcAb7ydCXja9fIko6D6L4DSqMU5TCXrIeB4Xh/vebgTo4h5iwXoegde4cBb0gOfx9dFDtNdteu2IpTXFPGQ5dx284NVV17aRcPhaYKVhv8hpV+GAqHPEgJXvhOGRXu1eNV/pIjJ+i+Yd9ucxFcWqgmaf9Ly57oiTAJEESU6UQT/WGysxEHVDoJgNXhbyUcpRVBmx+u1c8WNCm6ku35X9qW5O37buTq47k6z7yUkuIbd8g49jLsQ3YwuEx+ebpjBj0t0gW/NvQu6hxFTUJvzbgHIno2iwYBU96VrF06x4icXPKJJeEwvFdN43IqepwBqMHgT8RYM9e84wVoUP4jVWVJJvyN9AJTcznuSwONDrz9CH0tOcjVUDsYtN9QlK2LuXJx/z6hLa+4Hm+8olE/3dtF4UI31HoHTw62wTzjJkSvlou2d2qa53lcQvoNy8TthD2v+03zUEjadcbbA8WFdLI1Rlk36+SgXVMkpW/M8oCPkTl0RfdiGIPIVtDNXR9iPA2tQHRaOukNE/CnlwJBKNgguRk6/lokjlW3KTCHUpPOk2OOtZlvBy5KeVh06Fycjp8WZibYfT8ZUox5/I/EeSXncOeHAr4/2zDGmHmv/oVEtoQvaQUM7XzHvMDjfEM3rfWkckfJi7+e8aEM8tu+81Dv63VKjNJuGDMCKwfVh/W9u+fK4/UE/r66sDf5wijW51OCoS66sqc7aZKqtB2YbLUblsyeUqHo9k1hRNuDDm2mEzmZ3sErakmb0iFpr2kSwBTPI6a54UzR/OvyjjqrXx+opGn0lM3uIJXbaQfXDsQs3xCU6S+GYrIbR1svTzKajsEh8OCxnZ5AtJFwY0muqKSYXWq+HO7lFyN0xFJNP86ZR1On9G7a1aY6SGfW1mCTldRSDXzVo1S0+9Um4LldMc6pPhkSZ97rLKPbMR7m3oZMsqyjxX9wdf2Has8iqBVo51ahdJpV3yK9I8p3iGncszn846p8nHrHPGw/MUkVofPDJI7EAouTf2LkltAQ5Oh+GAAs+uP+mn0Sp1SAyk+6rHixbubycn7Iq5P24Gx255yDV7AH2ZknYO1bcOmDBh2d6qR29/8HnH/KpLirnXDKZl+Dxa1QBimrJztd6PhYveQqRRg5nkTDLrjGgf4ol0jej4kL1+lqpAT65NdFcotO3n/sRpOjYJfjc4oTqmln+rjgOdtXhvJNStcNi0708Ui6xZs08ZRTfBxG2WSo/WVvOY/UlfN/sfgc+iOftI2AU98O6uqvnP8bFwmTE+TJdv+1mYS5KOANte2f6ssCvi0R0R35EMy2t4DDLnnlJAi33IPmHuhOJyl8btPp7lPHnBtdbXwc6m9YUx7KGhsg5c0nLETiGZQvEQdC0XJcA2virW7skfOFqTZ2r4fFSvzrm0Um0MjUhv/xmpfxJxZ7aANPPs3DiITSxyIKyiQ0dQN5b99R6w+wquHMyBedMTMQHzW+z3tfhuX5KF1y/DS3miaJ1Q51Bpw4CIAqdn3om5EX7YTqrxTOywaYte/aZjCOc4/xeLBmXrZyy2YCCy++wHhBv9c0cACZuJyTrVmQP5SgaRZf76Q6xTL1BEIEZWYqvOAZGl7sJ7pvWiy1OTP0XeJMRcsWC6QwEEwnc6d5qL9IdqO3fK9elxfvxdWCHRcNl+xBPBnDn2UUu9w5OBZid+ovz61Dy6E4xKrhtNPbozhqX0VYLKHgQwRPoDrea2VEdHYdRO0wRjQRDc3uT/7O8odzF4ct0TgKgzP3a6Vhg83rqUa1KNqCx6NWUa4x+yBUWjbE4ejEJEf82IIAJUpqxl4t++vbMi7ulHyCOBzwrgweHPYFs8FPW6yMteq19rEJfrMLxp67dOwRrONstkp/1Qc+a6LJObRxh/gF4bY/v/IFc7NQDNMyavtZsQPIN4KZr9XSk6wLKd1SsUmxrK0xpDiydIUfSkaC1gJxCTHa7qPWhe10WYY59s/gTJxXBkpiTY2OBjBQklJupPTtQBBnmO/qHrPxT4Ob83BJN1AiwCC+VejrUscYfzrmOgEvD2RggghmfxDeyWeNI6vz6XBEEr/qCfCszqX7lDpp+Qd2/jwKFAH5lFPLnNvaIaXDAw/i/nZXIbjkBg3DgQXMLsC01CbPKPnT7PMLeUctLIjju+vvSv+eC3y8LSVb6zpSsOaM5vs9e04pK5dtsArwvGHF8JAbs2epLgdBXoejpyOmzuRte8dWGCp6HqpanGDpi38iWUM6dH85JvFUX0isEmRrFyylgoJHvZf+rfGb2bUS6RvAUWIfHdyr3hCht/q0OMNlQSTBkUIjgTGlBAcnKdYGjQeBgB6how5qViZzDTxHQ7FnpmcHl9Ct19j6fMlmVuXsFn/TqwcVCcx3Diht/FiOPBZ/Dpy+Wu47siLuAGpCWFKBG9e1ZVdCzV79FsovdikfL81g0TIt1bpwzylKGAxfaEr3JTJNJFlJmicBmzBkvoI7nxa8aaGbm5w/CF/FuI79stEeIKgyutOK07tjxk1hH5yReRwrUP/Y9+Mn9Og8YO4Su8Y2iDbECYcj3Z4Ioe5r8iYYQLNb+52G1fPZmYol7HlXNX/RlrzKJqFzRYAfggxARdr66HIEPPZn6wASB1+cM0Xc08l8mj7XYXe82P8z5niCJIigS8HmBFKWKJ/w8mmiGtKCykMMbzmpYXEP2oaiZyv3V7BtzO0/nJBzmUhDcdtAmgiuKSMchujTwVdt4r1B0FWhrVfvwpaIH00oKpchQgeT5yvQaZsFEGEqf67WK0lN5VbygyjfQRQ9EfXBHabP6TCY0E8TDFt6tB05//UEtFkhj1x5fRODauahxeGuWZ2pzH1JwE8EUUMv03/P3Fw469oJjtsMARlGZYaLrD/A1PTlb+H25mAQ6N2a8Gg9q24uBIcIh6vUWr8L/JYY4FWVxYn/4JHSqWqIGYgON4/IUi7Umd2tM9iL5/ALMYe0FMqpH9ZMa4hEttzkGvzMAev8PDZIbzFunfdnzUi0D+zfcg/a91zStTc1+YhRF9Iv1RBHydZMVC4Z8HyUDCwDJ9eoWYkgB2dIT7N6o/o+uEEUwsWp5AdZiC6yW9vMDTouYKqXgNoifP4bPk9ohi7Q/a2Qhl9Qy8T8zNYxVBA1grMIpDVNrd7/3eSYSWiHC4o+GikkQ3lzUrPgojr168dwXKyt3mwc0XJ/N/BmQmMaGzZxfCipw8dERTwXL+RWCaZhzapg72R8a374yA8GgvXlpCBPOKtVloToB4XljlgpzqEpvUxRmHcCFxXB6GPAGo5NtDZPJpwhIoDd07yn4MOdqR8oBDnms9j+AJCdVGnajApkdY4JN/FT6ifGLTULg/pQFLzGKMEexyAqbVn48MlmKIEDbt2mS9s2Y4m3j2jrNKKGijlFaLNLgFpPwEX+/39a2CoFjMafybO8/YyBGGBb5gHgIaiYkpeUe5/tyROGyc6KozACT1eiIdj14+ZfHiMOkDwP6o44tQMz1XugHMYIxyT6TcXPRi4oX6tcOGTepATkpwSS7NUJKiezW+aaS9cJacwPyZ/7monPkK9E9E/Pw8Z8KA57nrG+RXtw4SRQElaITwGD5bzAY97HD+qWKY9YM9ZbdSoJerQTifFf3OnjXSvVSS4ghonLOQN7u77ljOROoctIRvVRP6bk51wwhP4gFwG27OKjRyBWRfWMJPZ+8z9xE2ES3xj2FUg28MSUhqD1RPKA3b5WKVTcZh/Kr1BrNYArocMMj0Uk1M0IFov+9F4433INPCC00FwV7mfmlIG2gpi5R+qJqIeVICroA+AiHMxvh9d1lZqDyJn5NcnN+UR85sp3A3C5Izx9scK7cv0YUPsLADM6s8lLDh+Ox7FCWrpk4Tim61V/j+8E+1Di1qLTHAI6mxivi/G001mOWjRDXmZbLgWhlsr2g7t2PzfpT3c/oGXXfLyPz3PgqcNbi/edcymGdgmbmfF2F9O6jpIlmuk14QqPZQQHSCP52jwo7W2sAw/Z0EqnqnFyZdnIvZ3ufLQvqWVe90h60tmSUUD1oKznHlzs0pzEcAfPJtDGnA/5h9uAkxnwl/zQdyqKaJCHx5GdqlEwaDtoEEWMvHpA1zPSHQdV4bdARrdDeMreHWoa3s5U9XgcETFJ0irzF3sbtCwArV/nBSBRqP+iYvlZloPfPUGm9Vh/opWCsTbnFSczyqg8NQZdfd88FdRVpreZqBaaWppu6IH8jcao+/MpTX8c7SY7CtFM70+LZWJlAD5rI9Rf6C77yupi1GGFOSNSdIJFNOe3WBEf6kyHlBMPja/cEmPg9Ab4JHSCrag45rTyvxbd/pN7VIZHvXqFubjjv6vGF7uBsGUjLQ7jvu2AzmaVZf1zoUDQV67eC1vGKsDQgjvGGD2qqlFNR8AoSQlbAZ9wtDzUFJNrNSe0HkBybi0+0IdhkyweRFcYSHNSu9cUIs7ve4mv3w1g8uGo8LPLr91Wy8GLKb0wJD04A384FwCOl6Kg5T/P4spZ3cXqqVbOLgev9Fxbs/0+ehdJnotHF27aFwlgYwC+9/N+936bcNWdClnqOiidjUYHAKh6yf1RAMvyP+Yxe0HmQ2TwkytmOyn8ABlc9lKJdKaj3byj4tqV9kjI+tvweguQMXnzCo+AmNYdJT53VCORd2hPMM2ZqevlG3Qr0TwymAzKUkWmTbzwuwRyu9GMvK2qEG1oRdSR0tIopWMGS7847J6HvBq+/crZzIcOIx+P+rg5EQEM28Qju7kZMtc+jgqKtCxYqhwI5xd6Ur5jdItDfckE1CBSYSFVF9I+gvEWwhsxtkuuD73jqWTSiLFHxTY4YxKZT/lGnB9jht+wZTtiFWnYcgzipJTZTl2DXjFvMJYEPBddidpe2IX/yApCcfclmxdyMj0DBf4NLn28N+DRd2Z7yBXWfkn4u33f2z5DdMCLEYLo/ld9RiO8COtVx0WSjtUDXDQXznE7wkfnZt7nj8XssrGzMF81QBoclMlZoweu21sna2017L1kSHQXdbyHG38rl1vMsqPAiMk4Msvlf/EJxOcLqYxJOykX9F88SpAI9i8IHZQWPurYBWT8Mz3CjyHZPmuLOFdlCvfU/uCZkHbZVEWb7J14MhWlxcVOnwhT5Qp9Jj4Kb2TNY4qu5JhSfbzXJyPxA4Yh7c2HeTKh8DqW9SnkdXDDWegw3AXtzR35g4fjCrh6KuFth6ZEZ0kpHnj/mpPuOuSMl7M9vImlCsdYFzGHGmF2deH5NiGmDrk5rGXulNsno9nJJ3SByNaORpVWZfNvtE396YI37FVNq5oEvQBmTSBccZVp2SecgDyji6x6rBmeSbBPZmj2vEqA0OIr55HfQvpjra7hyuzWlET7dofqS+HJG2v1cN7PcexktU/dzCAVFmsKASRsMsjgJ2LDTsiiRDm3v3oAUkzJK/lXWEp8ACXbdOEj7CCI8E/SWRlWkIrPKVjt6zCJNnPlqy45bCi1UKDMvtOnR0fE/Ot5C/whHp3tMeIv5JXWTZbC8q9qfg+ZsxG5dZ3rXO6XC5S4H95c+dpOeg6ojSXc0nDZe2rti7MjyE6LB1pc1E00LekFFe3WMsQwTP6OG9dGftmqRkMbctj25vlVARZvaNMw6hHcxNSauyFp0yfL9snZbwVSg7tSVjMuvnSF2p+5cEUtl2fU7J51HP1h5bM8mShdha+7f335Ur7xK/050vpB7LnyHDla/g0iJ71Qo5nenLB2BDNqEzjtTAvlJk4NI/avyNXk4AssXVmh9QHkvxT4sGjdSGf9C21BYtnwSdi3xlxeec18OmQ0SMXVWAYeOIS8D8qKAyFaSRkBzFIeuo19O2xfvlOwbLlxWnZ/T6Z+cS3ZDYAK5L+zYJ81GFEU4IiGJILL4oSdpDysxJH31NdogSRSp3Ij32u3ETwziDmcZ5ZO4BKZAKItUBEjh+DFzEt/U7CtcsIZVvsNF/7PmMNIcljqPLHp4FCpii8q5c5L+v5mQ4islLYUAAnHNaAQf9MArBCInAe1Ajpyp0WbaCGBENF7ArCBfARwg8zBFr2U0A2wGAPNSjtJQDiAAAAAAA"
+    },
+    {
+      "id": "prod-g1",
+      "shopId": "shop-grocery-1",
+      "name": "Aashirvaad Shudh Chakki Atta",
+      "unit": "5 kg",
+      "price": 215,
+      "mrp": 245,
+      "category": "Atta & Rice",
+      "inStock": true,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23f97316%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23c2410c%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3EAtta%205kg%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "prod-g2",
+      "shopId": "shop-grocery-1",
+      "name": "Fortune Kachi Ghani Mustard Oil",
+      "unit": "1 L",
+      "price": 155,
+      "mrp": 175,
+      "category": "Oil & Ghee",
+      "inStock": true,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23eab308%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23a16207%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3EMustard%20Oil%201L%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "prod-g3",
+      "shopId": "shop-grocery-1",
+      "name": "Arhar (Toor) Dal Premium",
+      "unit": "1 kg",
+      "price": 148,
+      "mrp": 165,
+      "category": "Pulses",
+      "inStock": true,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23d97706%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2392400e%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3EToor%20Dal%201kg%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "prod-g4",
+      "shopId": "shop-grocery-1",
+      "name": "Tata Tea Gold",
+      "unit": "500 g",
+      "price": 240,
+      "mrp": 270,
+      "category": "Tea & Beverages",
+      "inStock": true,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23dc2626%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23991b1b%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3ETata%20Tea%20500g%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "prod-g5",
+      "shopId": "shop-grocery-1",
+      "name": "Refined Sugar (Cheeni)",
+      "unit": "1 kg",
+      "price": 46,
+      "mrp": 52,
+      "category": "Staples",
+      "inStock": true,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2364748b%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23334155%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3ESugar%201kg%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "prod-g6",
+      "shopId": "shop-grocery-1",
+      "name": "Parle-G Family Pack",
+      "unit": "800 g",
+      "price": 85,
+      "mrp": 95,
+      "category": "Snacks",
+      "inStock": true,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23f59e0b%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23b45309%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3EParle-G%20Pack%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "prod-v1",
+      "shopId": "shop-veg-2",
+      "name": "Fresh Pahadi Aloo (Potatoes)",
+      "unit": "1 kg",
+      "price": 30,
+      "mrp": 36,
+      "category": "Root Veg",
+      "inStock": true,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23a16207%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23713f12%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3EFresh%20Aloo%201kg%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "prod-v2",
+      "shopId": "shop-veg-2",
+      "name": "Nashik Red Onion (Pyaz)",
+      "unit": "1 kg",
+      "price": 38,
+      "mrp": 45,
+      "category": "Root Veg",
+      "inStock": true,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23be123c%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23881337%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3ERed%20Pyaz%201kg%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "prod-v3",
+      "shopId": "shop-veg-2",
+      "name": "Deshi Tamatar (Tomatoes)",
+      "unit": "1 kg",
+      "price": 35,
+      "mrp": 42,
+      "category": "Daily Veg",
+      "inStock": true,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23ef4444%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23b91c1c%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3ETamatar%201kg%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "prod-v4",
+      "shopId": "shop-veg-2",
+      "name": "Hari Matar (Green Peas)",
+      "unit": "500 g",
+      "price": 40,
+      "mrp": 50,
+      "category": "Seasonal",
+      "inStock": true,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2316a34a%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2314532d%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3EHari%20Matar%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "prod-v5",
+      "shopId": "shop-veg-2",
+      "name": "Fresh Palak (Spinach)",
+      "unit": "1 Bunch",
+      "price": 20,
+      "mrp": 25,
+      "category": "Leafy",
+      "inStock": true,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2315803d%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23052e16%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3EFresh%20Palak%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "prod-v6",
+      "shopId": "shop-veg-2",
+      "name": "Adrak & Lahsun Combo",
+      "unit": "250 g",
+      "price": 45,
+      "mrp": 55,
+      "category": "Essentials",
+      "inStock": true,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23ca8a04%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23854d0e%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3EAdrak%20Lahsun%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "prod-d1",
+      "shopId": "shop-dairy-3",
+      "name": "Fresh Buffalo Milk (Full Cream)",
+      "unit": "1 L",
+      "price": 68,
+      "mrp": 72,
+      "category": "Milk",
+      "inStock": true,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230284c7%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230369a1%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3EFresh%20Milk%201L%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "prod-d2",
+      "shopId": "shop-dairy-3",
+      "name": "Malai Fresh Paneer",
+      "unit": "250 g",
+      "price": 95,
+      "mrp": 110,
+      "category": "Paneer",
+      "inStock": true,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230ea5e9%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230369a1%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3EFresh%20Paneer%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "prod-d3",
+      "shopId": "shop-dairy-3",
+      "name": "Shuddh Desi Cow Ghee",
+      "unit": "500 ml",
+      "price": 340,
+      "mrp": 380,
+      "category": "Ghee",
+      "inStock": true,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23eab308%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23a16207%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3EDesi%20Ghee%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "prod-d4",
+      "shopId": "shop-dairy-3",
+      "name": "Matka Dahi (Fresh Curd)",
+      "unit": "500 g",
+      "price": 45,
+      "mrp": 50,
+      "category": "Curd",
+      "inStock": true,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2306b6d4%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230e7490%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3EMatka%20Dahi%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "prod-e1",
+      "shopId": "shop-ess-4",
+      "name": "Dettol Antiseptic Liquid",
+      "unit": "250 ml",
+      "price": 128,
+      "mrp": 140,
+      "category": "First Aid",
+      "inStock": true,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2310b981%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23047857%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3EDettol%20250ml%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "prod-e2",
+      "shopId": "shop-ess-4",
+      "name": "Electral ORS Powder (Pack of 4)",
+      "unit": "4 pcs",
+      "price": 84,
+      "mrp": 92,
+      "category": "Health",
+      "inStock": true,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%233b82f6%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%231d4ed8%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3EORS%20Pack%3C%2Ftext%3E%3C%2Fsvg%3E"
+    },
+    {
+      "id": "prod-e3",
+      "shopId": "shop-ess-4",
+      "name": "Hand Sanitizer Gel",
+      "unit": "200 ml",
+      "price": 95,
+      "mrp": 110,
+      "category": "Hygiene",
+      "inStock": true,
+      "image": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22320%22%20height%3D%22220%22%20viewBox%3D%220%200%20320%20220%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%238b5cf6%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%235b21b6%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20rx%3D%2224%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22265%22%20cy%3D%2248%22%20r%3D%2236%22%20fill%3D%22rgba(255%2C255%2C255%2C0.14)%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22182%22%20r%3D%2248%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%22120%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20font-size%3D%2224%22%20font-weight%3D%22700%22%3ESanitizer%3C%2Ftext%3E%3C%2Fsvg%3E"
+    }
+  ],
+  "riders": [
+    {
+      "id": "rider-1",
+      "name": "Raju Bhaiya",
+      "phone": "919900112233",
+      "area": "Sadar Bazar & Gandhi Nagar",
+      "vehicle": "Hero Splendor (MP-06)",
+      "available": true
+    },
+    {
+      "id": "rider-2",
+      "name": "Vikram Singh",
+      "phone": "919900112244",
+      "area": "Porsa Road & Mandi Gate",
+      "vehicle": "Honda Activa",
+      "available": true
+    },
+    {
+      "id": "rider-3",
+      "name": "Monu Sharma",
+      "phone": "919900112255",
+      "area": "Station Road & Morena Road",
+      "vehicle": "TVS Jupiter",
+      "available": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-1798534590638",
+      "orderNumber": "AMB-3798",
+      "shopId": "shop-grocery-1",
+      "shopName": "Gupta Kirana & General Store",
+      "customerName": "jatin sharma",
+      "customerPhone": "6265465435",
+      "location": {
+        "address": "docter colony ambah ",
+        "landmark": "Sadar Bazar, Ambah",
+        "pincode": "476111",
+        "lat": 26.7078,
+        "lng": 78.2289
+      },
+      "items": [
+        {
+          "productId": "prod-1798533052200",
+          "name": "fogi oil",
+          "unit": "1 kg",
+          "price": 220,
+          "quantity": 1
+        },
+        {
+          "productId": "prod-g1",
+          "name": "Aashirvaad Shudh Chakki Atta",
+          "unit": "5 kg",
+          "price": 215,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 435,
+      "deliveryFee": 0,
+      "platformFee": 5,
+      "total": 440,
+      "paymentMode": "COD",
+      "paymentVerified": false,
+      "status": "Accepted",
+      "packed": true,
+      "createdAt": "2026-12-29T08:56:30.638Z",
+      "updatedAt": "2026-12-29T08:58:06.177Z"
+    },
+    {
+      "id": "ord-1798532074652",
+      "orderNumber": "AMB-5989",
+      "shopId": "shop-grocery-1",
+      "shopName": "Gupta Kirana & General Store",
+      "customerName": "jatin sharma",
+      "customerPhone": "6265465435",
+      "location": {
+        "address": "Ward 4, Near Main Market, Ambah",
+        "landmark": "Sadar Bazar, Ambah",
+        "lat": 26.7078,
+        "lng": 78.2289
+      },
+      "items": [
+        {
+          "productId": "prod-g1",
+          "name": "Aashirvaad Shudh Chakki Atta",
+          "unit": "5 kg",
+          "price": 215,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 215,
+      "deliveryFee": 0,
+      "total": 215,
+      "paymentMode": "WhatsApp QR",
+      "paymentVerified": false,
+      "upiLink": "upi://pay?pa=guptakirana%40upi&pn=Gupta%20Kirana%20%26%20General%20Store&am=215&cu=INR&tn=Order%20AMB-5989",
+      "status": "Accepted",
+      "packed": false,
+      "createdAt": "2026-12-29T08:14:34.652Z",
+      "updatedAt": "2026-12-29T08:17:02.299Z"
+    },
+    {
+      "id": "ord-demo-1",
+      "orderNumber": "AMB-1041",
+      "shopId": "shop-veg-2",
+      "shopName": "Kisan Fresh Sabzi Mandi",
+      "customerName": "Ankit Tomar",
+      "customerPhone": "9876500112",
+      "location": {
+        "address": "House 42, Near Hanuman Mandir, Gandhi Nagar, Ambah",
+        "landmark": "Gandhi Nagar",
+        "lat": 26.7069,
+        "lng": 78.2275
+      },
+      "items": [
+        {
+          "productId": "prod-v1",
+          "name": "Fresh Pahadi Aloo (Potatoes)",
+          "unit": "1 kg",
+          "price": 30,
+          "quantity": 2
+        },
+        {
+          "productId": "prod-v3",
+          "name": "Deshi Tamatar (Tomatoes)",
+          "unit": "1 kg",
+          "price": 35,
+          "quantity": 1
+        },
+        {
+          "productId": "prod-v5",
+          "name": "Fresh Palak (Spinach)",
+          "unit": "1 Bunch",
+          "price": 20,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 115,
+      "deliveryFee": 0,
+      "total": 115,
+      "paymentMode": "COD",
+      "paymentVerified": false,
+      "status": "Pending",
+      "packed": false,
+      "createdAt": "2026-12-29T07:59:03.268Z",
+      "updatedAt": "2026-12-29T07:59:03.268Z"
+    },
+    {
+      "id": "ord-demo-2",
+      "orderNumber": "AMB-1040",
+      "shopId": "shop-grocery-1",
+      "shopName": "Gupta Kirana & General Store",
+      "customerName": "Priya Sharma",
+      "customerPhone": "9876500199",
+      "location": {
+        "address": "Ward 7, Porsa Road, Ambah",
+        "landmark": "Porsa Road",
+        "lat": 26.7091,
+        "lng": 78.2312
+      },
+      "items": [
+        {
+          "productId": "prod-g1",
+          "name": "Aashirvaad Shudh Chakki Atta",
+          "unit": "5 kg",
+          "price": 215,
+          "quantity": 1
+        },
+        {
+          "productId": "prod-g5",
+          "name": "Refined Sugar (Cheeni)",
+          "unit": "1 kg",
+          "price": 46,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 261,
+      "deliveryFee": 0,
+      "total": 261,
+      "paymentMode": "WhatsApp QR",
+      "paymentVerified": true,
+      "upiLink": "upi://pay?pa=guptakirana@upi&pn=Gupta%20Kirana&am=261&cu=INR&tn=Order%20AMB-1040",
+      "status": "Delivered",
+      "packed": true,
+      "riderId": "rider-1",
+      "riderName": "Raju Bhaiya",
+      "riderPhone": "919900112233",
+      "riderLiveNote": "Delivered & payment collected",
+      "createdAt": "2026-12-29T07:59:03.268Z",
+      "updatedAt": "2026-12-29T08:17:19.790Z"
+    }
+  ]
+}
